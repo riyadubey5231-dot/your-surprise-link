@@ -1,0 +1,41 @@
+body{
+        background-color: #E5D3B3;
+
+}
+.heart{
+width: 100px;
+height: 100px;
+vertical-align: middle;
+margin-top: 90px;
+}
+h1{
+    font-family: "Caveat",cursive;
+    color: #2F1B14;
+    font-size: 90px;
+    text-align: center;
+}
+h2{
+    font-family: "Caveat",cursive;
+    color: #664229;
+    font-size: 40px;
+
+}
+p{
+    font-family: "Caveat",cursive;
+    font-size: 24px;
+    line-height: 1.8;
+    color: #664229;
+
+}
+.letter-page{
+    width: 700px;
+    background-color: #FAF3E7;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 10px;
+}
+.heading{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}

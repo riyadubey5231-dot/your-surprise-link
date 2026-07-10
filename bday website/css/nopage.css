@@ -1,0 +1,49 @@
+body{
+    background-color: CCBEB1;
+}
+h2{
+    font-family: "Caveat", cursive;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color:  #664930;
+}
+img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    align-self: center;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+p{
+    color:  #664930;
+    font-family: "Caveat", cursive;
+    text-align: center;
+    font-size: 50px;
+}
+button{
+    border: #664930;
+    border-style: solid;
+    background-color: #664930;
+    border-radius: 90px;
+    width: 260px;
+    height: 60px;
+    color: #D5C2A5;
+    font-family: "Caveat", cursive;
+    font-size: 30px;
+
+}
+button:hover{
+    background-color: #885E43;
+    border: #885E43;
+    border-style: solid;
+    color: #D5C2A5;
+    cursor: pointer;    
+   
+}
+.btn{
+    display: flex;
+    justify-content: center;
+}

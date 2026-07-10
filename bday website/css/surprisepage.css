@@ -1,0 +1,36 @@
+img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    align-self: center;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+body{
+    background-color: #E5D3B3;
+    height:130vh ;
+}
+h1{
+    font-family: "Caveat", cursive;
+    color: #664930;
+    margin-top: 40px;
+    font-weight: 700;
+    font-size: 70px;
+   text-align: center;
+    animation: float 3s ease-in-out;
+}
+@keyframes float{
+    0%,100%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-8px);
+    }
+}
+p{
+    color: #664930;
+    font-family: "Caveat", cursive;
+    text-align: center;
+    font-size: 50px;
+}

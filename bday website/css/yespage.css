@@ -1,0 +1,93 @@
+body{
+    background-color: #E5D3B3;
+}
+.heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.heart{
+width: 100px;
+height: 100px;
+}
+h2,h1{
+    font-family: "Caveat", cursive;
+    color: #664930;
+    margin-top: 40px;
+    font-weight: 700;
+}
+h1{
+   font-size: 70px;
+   text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+
+
+
+
+.photo-box{
+    position: relative;
+    width: 350px;
+    margin: 0 auto;
+}
+
+.polaroid{
+    width: 300px;
+    display: block;
+    transform: rotate(-4deg);
+        background: white;
+    padding: 25px 25px 70px 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    
+}
+
+.tape{
+    position: absolute;
+    width: 100px;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-5deg);
+    z-index: 2;
+}
+p{
+    color: #987554;
+    font-size: 40px;
+    font-family: "Caveat", cursive;
+    text-align: center;
+}
+
+.letter-picture {
+    width: 400px;
+    height: 350px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+.letter-picture:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.bouquet {
+    width: 400px;
+    height: 350px;
+    object-fit: contain;
+    border-radius: 50%;
+    
+}
+.bouquet:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gift{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
